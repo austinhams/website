@@ -1,4 +1,3 @@
-
 ---
 title: "Powering Through: AARC Completes Major Backup Power Upgrade at J.J. Pickle"
 slug: "jj-pickle-repeater-power-upgrade"
