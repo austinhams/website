@@ -15,10 +15,10 @@ repeaters:
   - frequency: "146.880"
     offset: "-"
     tone: "107.2"
-    mode: "FM"
-    location: "Lakeway, Baylor Scott and White"
-    status: "Under Construction"
-    comments: "W5KA - Open repeater (Yaesu DR-2X)"
+    mode: "FM / C4FM"
+    location: "North Austin, Pickle Research Center"
+    status: "Up"
+    comments: "W5KA - Open repeater (Yaesu DR-2X), Connected to Texas Nexus"
 
   - frequency: "146.940"
     offset: "-"
@@ -92,10 +92,11 @@ repeaters:
     status: "Up"
     comments: "D-Star capable, but no internet currently, W5KA A - https://w5ka.dstargateway.org:8443/Dstar.do"
 
+    # Note: POC is Rolf Lagerquist - rolf@lagerquist.me
   - frequency: "144.650"
     offset: "+"
     tone: "107.2"
     mode: "FM / DMR"
     location: "Baylor Scott and White, Lakeway"
     status: "Up"
-    comments: "W5KA - Open repeater FM (Narrowband)"
+    comments: "W5KA - Open repeater FM (Motorola SLR5700), Narrowband"
