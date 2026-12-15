@@ -12,6 +12,15 @@
 
 repeaters:
 
+    # Note: POC is Rolf Lagerquist - rolf@lagerquist.me
+  - frequency: "145.180"
+    offset: "+"
+    tone: "107.2"
+    mode: "FM / DMR"
+    location: "Baylor Scott and White, Lakeway"
+    status: "Up"
+    comments: "W5KA - Open repeater FM (Motorola SLR5700), Narrowband"
+
   - frequency: "146.880"
     offset: "-"
     tone: "107.2"
@@ -91,12 +100,3 @@ repeaters:
     location: "South Austin, South Austin Medical Center"
     status: "Up"
     comments: "D-Star capable, but no internet currently, W5KA A - https://w5ka.dstargateway.org:8443/Dstar.do"
-
-    # Note: POC is Rolf Lagerquist - rolf@lagerquist.me
-  - frequency: "144.650"
-    offset: "+"
-    tone: "107.2"
-    mode: "FM / DMR"
-    location: "Baylor Scott and White, Lakeway"
-    status: "Up"
-    comments: "W5KA - Open repeater FM (Motorola SLR5700), Narrowband"
